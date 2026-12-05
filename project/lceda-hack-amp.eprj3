@@ -31,14 +31,6 @@
       }
     },
     "schematics": {
-      "fc9dca7b2f5d7a46": {
-        "uuid": "fc9dca7b2f5d7a46",
-        "name": "amp",
-        "board": "8b47ff4d96d72bbd",
-        "source": "",
-        "version": "1796467428968",
-        "updateTime": 1796467429270
-      },
       "64f3cb56086f3594": {
         "uuid": "64f3cb56086f3594",
         "name": "Schematic1",
@@ -46,18 +38,17 @@
         "source": "",
         "version": "1796467432138",
         "updateTime": 1796467432138
+      },
+      "fc9dca7b2f5d7a46": {
+        "uuid": "fc9dca7b2f5d7a46",
+        "name": "amp",
+        "board": "8b47ff4d96d72bbd",
+        "source": "",
+        "version": "1796469299934",
+        "updateTime": 1796469299934
       }
     },
     "sheets": {
-      "c9ba4bae942ab768": {
-        "uuid": "c9ba4bae942ab768",
-        "title": "amp",
-        "schematic_uuid": "fc9dca7b2f5d7a46",
-        "zIndex": 1,
-        "source": "",
-        "version": "1796467428968",
-        "updateTime": 1796467429270
-      },
       "ba8171d4a34888ec": {
         "uuid": "ba8171d4a34888ec",
         "title": "P1",
@@ -66,18 +57,18 @@
         "source": "",
         "version": "1796467432138",
         "updateTime": 1796467432138
+      },
+      "c9ba4bae942ab768": {
+        "uuid": "c9ba4bae942ab768",
+        "title": "amp",
+        "schematic_uuid": "fc9dca7b2f5d7a46",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796469299934",
+        "updateTime": 1796469299934
       }
     },
     "pcbs": {
-      "b8e37ffa212f499a": {
-        "uuid": "b8e37ffa212f499a",
-        "title": "amp",
-        "board": "8b47ff4d96d72bbd",
-        "parent_uuid": "",
-        "source": "",
-        "version": "1796467428968",
-        "updateTime": 1796467429275
-      },
       "8d3e9c732ca8c9dc": {
         "uuid": "8d3e9c732ca8c9dc",
         "title": "PCB1",
@@ -86,6 +77,15 @@
         "source": "",
         "version": "1796467430825",
         "updateTime": 1796467430825
+      },
+      "b8e37ffa212f499a": {
+        "uuid": "b8e37ffa212f499a",
+        "title": "amp",
+        "board": "8b47ff4d96d72bbd",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796469722969",
+        "updateTime": 1796469722969
       }
     },
     "panels": {

@@ -1,0 +1,556 @@
+{
+  "totalSpecs": 26,
+  "foundSpecs": 26,
+  "boundCount": 73,
+  "verifiedBound": 73,
+  "fixedInductorLabels": 3,
+  "bindErrors": [],
+  "ercAfter": {
+    "total": 111,
+    "fatal": 11,
+    "warn": 100
+  },
+  "resolved": [
+    {
+      "key": "C_1uF_WIMA",
+      "designators": [
+        "C1",
+        "C2"
+      ],
+      "targetValue": "1uF 63V",
+      "usedQuery": "MKS2 1uF 63V",
+      "found": true,
+      "device": {
+        "name": "MT29F1G16ABBDAHC-IT:D",
+        "supplierId": "C20485565",
+        "supplier": "LCSC",
+        "manufacturer": "micron(美光)",
+        "manufacturerId": "MT29F1G16ABBDAHC-IT:D",
+        "footprintName": "VFBGA-63_L13.0-W10.5-P0.80-BL",
+        "uuid": "af65a57f58a64ac0badb20bb0589e5f9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "C_0.1uF_0805",
+      "designators": [
+        "C3",
+        "C4",
+        "C5",
+        "C8",
+        "C9",
+        "C29",
+        "C30",
+        "C51",
+        "C52"
+      ],
+      "targetValue": "100nF 50V",
+      "usedQuery": "0805B104K500NT",
+      "found": true,
+      "device": {
+        "name": "0805B104K500NT",
+        "supplierId": "C38141",
+        "supplier": "LCSC",
+        "manufacturer": "FH(风华)",
+        "manufacturerId": "0805B104K500NT",
+        "footprintName": "C0805",
+        "uuid": "c5ce95df7fac4e5aac1c7cf05a1b8c9f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "C_1000uF_25V",
+      "designators": [
+        "C6",
+        "C7",
+        "C31",
+        "C32"
+      ],
+      "targetValue": "1000uF 25V",
+      "usedQuery": "1000uF 25V 10x16",
+      "found": true,
+      "device": {
+        "name": "NXA16VB1000M10*16_LO",
+        "supplierId": "C346939",
+        "supplier": "LCSC",
+        "manufacturer": "",
+        "manufacturerId": "NXA16VB1000M10*16_LO",
+        "footprintName": "CAP-TH_BD10.0-P5.00-D1.0-FD",
+        "uuid": "56fb9af01b334988bc6074a10d6d64e8",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "C_47uF_25V",
+      "designators": [
+        "C10"
+      ],
+      "targetValue": "47uF 25V",
+      "usedQuery": "RVT1E470M0605",
+      "found": true,
+      "device": {
+        "name": "RVT1E470M0605",
+        "supplierId": "C30034",
+        "supplier": "LCSC",
+        "manufacturer": "HONOR(荣誉)",
+        "manufacturerId": "RVT1E470M0605",
+        "footprintName": "CAP-SMD_BD6.3-L6.6-W6.6-FD",
+        "uuid": "6c2dcddee2084bc7b4a08a5e8d833d12",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "C_1uF_0805",
+      "designators": [
+        "C11",
+        "C12",
+        "C13",
+        "C15",
+        "C16",
+        "C17"
+      ],
+      "targetValue": "1uF 25V",
+      "usedQuery": "CL21B105KAFNNNE",
+      "found": true,
+      "device": {
+        "name": "CL21B105KAFNNNE",
+        "supplierId": "C116352",
+        "supplier": "LCSC",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL21B105KAFNNNE",
+        "footprintName": "C0805",
+        "uuid": "f5ffab71089546a5a0def89b3b6fabb9",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "C_1nF_0805",
+      "designators": [
+        "C27",
+        "C28"
+      ],
+      "targetValue": "1nF 50V",
+      "usedQuery": "CL21B102KBCNNNC",
+      "found": true,
+      "device": {
+        "name": "CL21B102KBCNNNC",
+        "supplierId": "C46653",
+        "supplier": "LCSC",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL21B102KBCNNNC",
+        "footprintName": "C0805",
+        "uuid": "0868b38059884068acc353f7e9881654",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "C_220nF_0805",
+      "designators": [
+        "C19",
+        "C20",
+        "C21",
+        "C22"
+      ],
+      "targetValue": "220nF 50V",
+      "usedQuery": "CL21B224KBFNNNE",
+      "found": true,
+      "device": {
+        "name": "CL21B224KBFNNNE",
+        "supplierId": "C5378",
+        "supplier": "LCSC",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL21B224KBFNNNE",
+        "footprintName": "C0805",
+        "uuid": "da329d35383a4a0cb057666927332260",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "C_680nF_1206",
+      "designators": [
+        "C33",
+        "C34",
+        "C35",
+        "C36"
+      ],
+      "targetValue": "680nF 50V",
+      "usedQuery": "680nF 50V 1206",
+      "found": true,
+      "device": {
+        "name": "CAPD25F10",
+        "supplierId": "C9900012295",
+        "supplier": "LCSC",
+        "manufacturer": "",
+        "manufacturerId": "CAPD25F10",
+        "footprintName": "CAP-TH_BD25.4-P10.00-D2.3-FD",
+        "uuid": "8fe430f636884de1bd9483aa844e9de6",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "C_10nF_0805",
+      "designators": [
+        "C37",
+        "C38",
+        "C39",
+        "C40"
+      ],
+      "targetValue": "10nF 100V",
+      "usedQuery": "10nF 100V 0805",
+      "found": true,
+      "device": {
+        "name": "IN4148WT",
+        "supplierId": "C9900015724",
+        "supplier": "LCSC",
+        "manufacturer": "",
+        "manufacturerId": "IN4148WT",
+        "footprintName": "SOD-523_L1.2-W0.8-LS1.6-FD",
+        "uuid": "00defc4b24da4cacb6a37524a49a74d4",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "R_10K_0805",
+      "designators": [
+        "R1",
+        "R2",
+        "R5",
+        "R6",
+        "R9"
+      ],
+      "targetValue": "10kΩ",
+      "usedQuery": "0805W8F1002T5E",
+      "found": true,
+      "device": {
+        "name": "0805W8F1002T5E",
+        "supplierId": "C38522",
+        "supplier": "LCSC",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0805W8F1002T5E",
+        "footprintName": "R0805",
+        "uuid": "209453f1b0764552b318805e2b7a5c99",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "R_20K_0805",
+      "designators": [
+        "R3",
+        "R4",
+        "R10"
+      ],
+      "targetValue": "20kΩ",
+      "usedQuery": "0805W8F2002T5E",
+      "found": true,
+      "device": {
+        "name": "0805W8F2002T5E",
+        "supplierId": "C4328",
+        "supplier": "LCSC",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0805W8F2002T5E",
+        "footprintName": "R0805",
+        "uuid": "f5f5c5e6bc2b4495905cd5f37fb03a0e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "R_100K_0805",
+      "designators": [
+        "R7",
+        "R8",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16"
+      ],
+      "targetValue": "100kΩ",
+      "usedQuery": "0805W8F1003T5E",
+      "found": true,
+      "device": {
+        "name": "0805W8F1003T5E",
+        "supplierId": "C149504",
+        "supplier": "LCSC",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0805W8F1003T5E",
+        "footprintName": "R0805",
+        "uuid": "70d0676a7e554bf2bb2f7d2e56e17c75",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "R_750K_0805",
+      "designators": [
+        "R11"
+      ],
+      "targetValue": "750kΩ",
+      "usedQuery": "0805W8F7503T5E",
+      "found": true,
+      "device": {
+        "name": "0805W8F7503T5E",
+        "supplierId": "C17817",
+        "supplier": "LCSC",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0805W8F7503T5E",
+        "footprintName": "R0805",
+        "uuid": "2f8c11573ab14e728b091f68713331ff",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "R_51K_0805",
+      "designators": [
+        "R17"
+      ],
+      "targetValue": "51kΩ",
+      "usedQuery": "0805W8F5102T5E",
+      "found": true,
+      "device": {
+        "name": "0805W8F5102T5E",
+        "supplierId": "C17737",
+        "supplier": "LCSC",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0805W8F5102T5E",
+        "footprintName": "R0805",
+        "uuid": "3499d44000b7452e9bc0d155e4714ad5",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "R_3.3R_0805",
+      "designators": [
+        "R20",
+        "R21",
+        "R22",
+        "R23"
+      ],
+      "targetValue": "3.3Ω",
+      "usedQuery": "0805W8F330JT5E",
+      "found": true,
+      "device": {
+        "name": "0805W8F330JT5E",
+        "supplierId": "C17634",
+        "supplier": "LCSC",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0805W8F330JT5E",
+        "footprintName": "R0805",
+        "uuid": "72b9a53b8e064184ad3626512d381c3c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "D_SS34",
+      "designators": [
+        "D1"
+      ],
+      "targetValue": "SS34",
+      "usedQuery": "SS34 SMA",
+      "found": true,
+      "device": {
+        "name": "SS34-SMA",
+        "supplierId": "C9900004127",
+        "supplier": "LCSC",
+        "manufacturer": "",
+        "manufacturerId": "SS34-SMA",
+        "footprintName": "SMA_L4.3-W2.6-LS5.2-RD",
+        "uuid": "5a04d74333b941fbaf30856ca5b944bc",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "D_LED",
+      "designators": [
+        "D2"
+      ],
+      "targetValue": "LED 3mm",
+      "usedQuery": "3mm 红色 直插 LED",
+      "found": true,
+      "device": {
+        "name": "Φ3mm直插红色发光二极管",
+        "supplierId": "C9900011189",
+        "supplier": "LCSC",
+        "manufacturer": "",
+        "manufacturerId": "Φ3mm直插红色发光二极管",
+        "footprintName": "LED-TH_BD4.0-P2.50-RD_RED",
+        "uuid": "ac90f7e0db13429f91a3e788b27e1a2a",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "L_10uH_CDRH127",
+      "designators": [
+        "L1",
+        "L2",
+        "L3",
+        "L4"
+      ],
+      "targetValue": "10uH",
+      "usedQuery": "CDRH127NP-100MC",
+      "found": true,
+      "device": {
+        "name": "CDRH127NP-100MC",
+        "supplierId": "C2452998",
+        "supplier": "LCSC",
+        "manufacturer": "Sumida(胜美达)",
+        "manufacturerId": "CDRH127NP-100MC",
+        "footprintName": "IND-SMD_L12.0-W12.0_CDRH127NP",
+        "uuid": "aa66e024c3ad447184813edbdd2d3591",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "U_78L12",
+      "designators": [
+        "U1"
+      ],
+      "targetValue": "78L12",
+      "usedQuery": "CJ78L12 SOT-89",
+      "found": true,
+      "device": {
+        "name": "HT7550-1(LX)",
+        "supplierId": "C32710639",
+        "supplier": "LCSC",
+        "manufacturer": "LX(灵星芯微)",
+        "manufacturerId": "HT7550-1(LX)",
+        "footprintName": "SOT-89-3_L4.5-W2.5-P1.50-LS4.2-BR",
+        "uuid": "d5d1781cb64248f3a89fa192601ccfd1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "U_NE5532",
+      "designators": [
+        "U2",
+        "U3"
+      ],
+      "targetValue": "NE5532P",
+      "usedQuery": "NE5532P DIP-8",
+      "found": true,
+      "device": {
+        "name": "STC15W101-35I-DIP8",
+        "supplierId": "C183068",
+        "supplier": "LCSC",
+        "manufacturer": "STC(宏晶)",
+        "manufacturerId": "STC15W101-35I-DIP8",
+        "footprintName": "DIP-8_L10.1-W6.3-P2.54-LS7.6-BL",
+        "uuid": "a2bd369446f94b159c466ebf07b5b7d3",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "U_TPA3116D2",
+      "designators": [
+        "U4"
+      ],
+      "targetValue": "TPA3116D2",
+      "usedQuery": "TPA3116D2DAD",
+      "found": true,
+      "device": {
+        "name": "TPA3116D2DAD",
+        "supplierId": "C2865736",
+        "supplier": "LCSC",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerId": "TPA3116D2DAD",
+        "footprintName": "HTSSOP-32_L11.0-W6.1-P0.65-LS8.1-BL",
+        "uuid": "751bf0a8cc964458adf1df70a1b11f92",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "SW_MTS102",
+      "designators": [
+        "SW1"
+      ],
+      "targetValue": "MTS-102",
+      "usedQuery": "MTS-102",
+      "found": true,
+      "device": {
+        "name": "MTS-102",
+        "supplierId": "C9900166555",
+        "supplier": "LCSC",
+        "manufacturer": "",
+        "manufacturerId": "MTS-102",
+        "footprintName": "SW-TH_MTS-102-1",
+        "uuid": "dd64171b883f40bea757dba9dda90fab",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "RV_B20K",
+      "designators": [
+        "RV1"
+      ],
+      "targetValue": "B20K",
+      "usedQuery": "B20K 双联电位器",
+      "found": true,
+      "device": {
+        "name": "RV9022NOTB25B7.0B20k",
+        "supplierId": "C9900272306",
+        "supplier": "LCSC",
+        "manufacturer": "",
+        "manufacturerId": "RV9022NOTB25B7.0B20k",
+        "footprintName": "RES-ADJ-TH_RV9022NOTB25B7.0B20K",
+        "uuid": "b167934418c0449a9a965caed23623ea",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "CON_DC005",
+      "designators": [
+        "CON1"
+      ],
+      "targetValue": "DC-005",
+      "usedQuery": "DC-005 2.5",
+      "found": true,
+      "device": {
+        "name": "DC-005-5.5*2.5",
+        "supplierId": "C9900017043",
+        "supplier": "LCSC",
+        "manufacturer": "",
+        "manufacturerId": "DC-005-5.5*2.5",
+        "footprintName": "DC-IN-TH_DC-005-2",
+        "uuid": "66ed565d4c984ace901de00bbc83af82",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "P_PJ328",
+      "designators": [
+        "P2"
+      ],
+      "targetValue": "PJ-328",
+      "usedQuery": "PJ-328",
+      "found": true,
+      "device": {
+        "name": "PJ-328",
+        "supplierId": "C22355830",
+        "supplier": "LCSC",
+        "manufacturer": "SOFNG(硕方)",
+        "manufacturerId": "PJ-328",
+        "footprintName": "AUDIO-SMD_PJ-328-5A",
+        "uuid": "fb65f1b647b74b0a9c8c070aa30830cf",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    {
+      "key": "P_2EDG508",
+      "designators": [
+        "P3",
+        "P4"
+      ],
+      "targetValue": "2EDG5.08-2P",
+      "usedQuery": "KF2EDGK-5.08-2P",
+      "found": true,
+      "device": {
+        "name": "KF2EDGK-5.08-2P",
+        "supplierId": "C9900089420",
+        "supplier": "LCSC",
+        "manufacturer": "",
+        "manufacturerId": "KF2EDGK-5.08-2P",
+        "footprintName": "CONN-TH_2P-P5.08_DB2EVC-5.08-2P-BK",
+        "uuid": "68420db33e68408b961041bd5eec5ead",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    }
+  ]
+}

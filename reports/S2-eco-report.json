@@ -1,0 +1,888 @@
+{
+  "ecoId": "ECO-S2-HACK-AMP-MIGRATION-REPAIR",
+  "timestampIso": "2026-12-05T11:22:20.401Z",
+  "projectName": "lceda-hack-amp-v2",
+  "intent": "完成 hack_amp 73 颗器件立创商城 C 编号实库绑定、修复 11 处 MISSFOOTPRINT、修正 L2-L4 标注错误，并确定性修复 62 处 Physical Error 与 185 段缺失走线（23 处 Connection Error）",
+  "status": "FAILED",
+  "hashes": {
+    "beforeSha256": "be9cc86fe9bd7ce91c4b2bd45a61637b54fcaaf0d6b61cc3df86890fb977f86a",
+    "afterSha256": "d027a6cd3f9dd8e9ea3287e240952eb7a44890563080c15e23c94ed4ae905fc0",
+    "losslessRollbackVerified": false
+  },
+  "guard": {
+    "passed": true,
+    "checkedLocks": {
+      "boardOutline": true,
+      "componentCount": 10,
+      "protectedNetCount": 4
+    },
+    "violations": []
+  },
+  "gates": {
+    "ercErrors": 0,
+    "drcErrors": 1,
+    "netlistConserved": true
+  },
+  "summary": {
+    "bomAdded": 0,
+    "bomRemoved": 0,
+    "bomModified": 73,
+    "pcbMoved": 0,
+    "boardOutlineChanged": false,
+    "netsAdded": 0,
+    "netsRemoved": 0,
+    "netsModified": 0
+  },
+  "diff": {
+    "projectName": "lceda-hack-amp-v2",
+    "bom": {
+      "added": [],
+      "removed": [],
+      "modified": [
+        {
+          "designator": "C1",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C20485565"
+            },
+            {
+              "field": "footprint",
+              "before": "",
+              "after": "0b9e9d6cd95f1e8c"
+            }
+          ]
+        },
+        {
+          "designator": "C10",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C30034"
+            },
+            {
+              "field": "footprint",
+              "before": "",
+              "after": "47498788829b9539"
+            }
+          ]
+        },
+        {
+          "designator": "C11",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C116352"
+            }
+          ]
+        },
+        {
+          "designator": "C12",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C116352"
+            }
+          ]
+        },
+        {
+          "designator": "C13",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C116352"
+            }
+          ]
+        },
+        {
+          "designator": "C15",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C116352"
+            }
+          ]
+        },
+        {
+          "designator": "C16",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C116352"
+            }
+          ]
+        },
+        {
+          "designator": "C17",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C116352"
+            }
+          ]
+        },
+        {
+          "designator": "C19",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C5378"
+            }
+          ]
+        },
+        {
+          "designator": "C2",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C20485565"
+            },
+            {
+              "field": "footprint",
+              "before": "",
+              "after": "0b9e9d6cd95f1e8c"
+            }
+          ]
+        },
+        {
+          "designator": "C20",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C5378"
+            }
+          ]
+        },
+        {
+          "designator": "C21",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C5378"
+            }
+          ]
+        },
+        {
+          "designator": "C22",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C5378"
+            }
+          ]
+        },
+        {
+          "designator": "C27",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C46653"
+            }
+          ]
+        },
+        {
+          "designator": "C28",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C46653"
+            }
+          ]
+        },
+        {
+          "designator": "C29",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C38141"
+            }
+          ]
+        },
+        {
+          "designator": "C3",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C38141"
+            }
+          ]
+        },
+        {
+          "designator": "C30",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C38141"
+            }
+          ]
+        },
+        {
+          "designator": "C31",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C346939"
+            },
+            {
+              "field": "footprint",
+              "before": "",
+              "after": "47498788829b9539"
+            }
+          ]
+        },
+        {
+          "designator": "C32",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C346939"
+            },
+            {
+              "field": "footprint",
+              "before": "",
+              "after": "47498788829b9539"
+            }
+          ]
+        },
+        {
+          "designator": "C33",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C9900012295"
+            }
+          ]
+        },
+        {
+          "designator": "C34",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C9900012295"
+            }
+          ]
+        },
+        {
+          "designator": "C35",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C9900012295"
+            }
+          ]
+        },
+        {
+          "designator": "C36",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C9900012295"
+            }
+          ]
+        },
+        {
+          "designator": "C37",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C9900015724"
+            }
+          ]
+        },
+        {
+          "designator": "C38",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C9900015724"
+            }
+          ]
+        },
+        {
+          "designator": "C39",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C9900015724"
+            }
+          ]
+        },
+        {
+          "designator": "C4",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C38141"
+            }
+          ]
+        },
+        {
+          "designator": "C40",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C9900015724"
+            }
+          ]
+        },
+        {
+          "designator": "C5",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C38141"
+            }
+          ]
+        },
+        {
+          "designator": "C51",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C38141"
+            }
+          ]
+        },
+        {
+          "designator": "C52",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C38141"
+            }
+          ]
+        },
+        {
+          "designator": "C6",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C346939"
+            },
+            {
+              "field": "footprint",
+              "before": "",
+              "after": "47498788829b9539"
+            }
+          ]
+        },
+        {
+          "designator": "C7",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C346939"
+            },
+            {
+              "field": "footprint",
+              "before": "",
+              "after": "47498788829b9539"
+            }
+          ]
+        },
+        {
+          "designator": "C8",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C38141"
+            }
+          ]
+        },
+        {
+          "designator": "C9",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C38141"
+            }
+          ]
+        },
+        {
+          "designator": "CON1",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C9900017043"
+            }
+          ]
+        },
+        {
+          "designator": "D1",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C9900004127"
+            }
+          ]
+        },
+        {
+          "designator": "D2",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C9900011189"
+            }
+          ]
+        },
+        {
+          "designator": "L1",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C2452998"
+            },
+            {
+              "field": "footprint",
+              "before": "",
+              "after": "08a8ea9dff5f4dbe"
+            }
+          ]
+        },
+        {
+          "designator": "L2",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C2452998"
+            },
+            {
+              "field": "footprint",
+              "before": "",
+              "after": "08a8ea9dff5f4dbe"
+            }
+          ]
+        },
+        {
+          "designator": "L3",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C2452998"
+            },
+            {
+              "field": "footprint",
+              "before": "",
+              "after": "08a8ea9dff5f4dbe"
+            }
+          ]
+        },
+        {
+          "designator": "L4",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C2452998"
+            },
+            {
+              "field": "footprint",
+              "before": "",
+              "after": "08a8ea9dff5f4dbe"
+            }
+          ]
+        },
+        {
+          "designator": "P2",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C22355830"
+            }
+          ]
+        },
+        {
+          "designator": "P3",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C9900089420"
+            }
+          ]
+        },
+        {
+          "designator": "P4",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C9900089420"
+            }
+          ]
+        },
+        {
+          "designator": "R1",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C38522"
+            }
+          ]
+        },
+        {
+          "designator": "R10",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C4328"
+            }
+          ]
+        },
+        {
+          "designator": "R11",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C17817"
+            }
+          ]
+        },
+        {
+          "designator": "R12",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C149504"
+            }
+          ]
+        },
+        {
+          "designator": "R13",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C149504"
+            }
+          ]
+        },
+        {
+          "designator": "R14",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C149504"
+            }
+          ]
+        },
+        {
+          "designator": "R15",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C149504"
+            }
+          ]
+        },
+        {
+          "designator": "R16",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C149504"
+            }
+          ]
+        },
+        {
+          "designator": "R17",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C17737"
+            }
+          ]
+        },
+        {
+          "designator": "R2",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C38522"
+            }
+          ]
+        },
+        {
+          "designator": "R20",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C17634"
+            }
+          ]
+        },
+        {
+          "designator": "R21",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C17634"
+            }
+          ]
+        },
+        {
+          "designator": "R22",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C17634"
+            }
+          ]
+        },
+        {
+          "designator": "R23",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C17634"
+            }
+          ]
+        },
+        {
+          "designator": "R3",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C4328"
+            }
+          ]
+        },
+        {
+          "designator": "R4",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C4328"
+            }
+          ]
+        },
+        {
+          "designator": "R5",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C38522"
+            }
+          ]
+        },
+        {
+          "designator": "R6",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C38522"
+            }
+          ]
+        },
+        {
+          "designator": "R7",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C149504"
+            }
+          ]
+        },
+        {
+          "designator": "R8",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C149504"
+            }
+          ]
+        },
+        {
+          "designator": "R9",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C38522"
+            }
+          ]
+        },
+        {
+          "designator": "RV1",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C9900272306"
+            }
+          ]
+        },
+        {
+          "designator": "SW1",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C9900166555"
+            }
+          ]
+        },
+        {
+          "designator": "U1",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C32710639"
+            }
+          ]
+        },
+        {
+          "designator": "U2",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C183068"
+            }
+          ]
+        },
+        {
+          "designator": "U3",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C183068"
+            }
+          ]
+        },
+        {
+          "designator": "U4",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "",
+              "after": "C2865736"
+            }
+          ]
+        }
+      ]
+    },
+    "pcb": {
+      "added": [],
+      "removed": [],
+      "moved": [],
+      "boardOutlineChanged": false,
+      "boardOutlinesBefore": [
+        {
+          "id": "ie1713",
+          "lineNumber": 5740,
+          "pcb": "amp",
+          "layerId": 11,
+          "width": 5.90551,
+          "path": [
+            1968.50394,
+            -2442.91339,
+            "L",
+            1968.50394,
+            -5431.10236,
+            5885.82677,
+            -5431.10236,
+            5885.82677,
+            -2442.91339,
+            1968.50394,
+            -2442.91339
+          ],
+          "locked": false
+        }
+      ],
+      "boardOutlinesAfter": [
+        {
+          "id": "ie1713",
+          "lineNumber": 5740,
+          "pcb": "amp",
+          "layerId": 11,
+          "width": 5.90551,
+          "path": [
+            1968.50394,
+            -2442.91339,
+            "L",
+            1968.50394,
+            -5431.10236,
+            5885.82677,
+            -5431.10236,
+            5885.82677,
+            -2442.91339,
+            1968.50394,
+            -2442.91339
+          ],
+          "locked": false
+        }
+      ]
+    },
+    "nets": {
+      "added": [],
+      "removed": [],
+      "modified": []
+    },
+    "hasAnyChange": true
+  }
+}

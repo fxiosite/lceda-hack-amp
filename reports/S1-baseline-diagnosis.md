@@ -52,6 +52,17 @@
    - 立创商城 C 编号绑定率为 **0 / 73 (0%)**，无法直接进行嘉立创 SMT 贴片下单；
    - PCB 中 `L2`/`L3`/`L4` 功率电感的值字段在原工程中被误标为 `10uF`（应为 `10uH`，与 `L1` 及原理图注释 `CDRH127 10uH/5.4A` 一致）。
 
+### 发现 4：本机 KiCad 10.0.5 跨工具链对照归因（原工程缺陷 vs 转换损伤）
+使用本机 **KiCad 10.0.5**（`kicad-cli`）对 `source/kicad/` 隔离副本执行原生 ERC/DRC 对照：
+
+| 维度 | KiCad 10.0.5 原生基线 | 嘉立创 EDA 4.1.126 导入后 | 归因结论 |
+| :--- | :---: | :---: | :--- |
+| **PCB 未连接 / 断连** | **`0` unconnected items** | **`23` Connection Errors** | 🔴 **100% 跨软件转换损伤**（原板完全连通） |
+| **PCB 物理 Error** | **`6` Errors**（1 处 `Net-(C21-Pad1)` 0.0000mm 幽灵线段交叉 + 5 处铺铜间距 0.5068mm vs 0.5080mm） | **`62` Physical Errors** | 🟡 原工程 6 处轻微问题，叠加嘉立创更严工艺规则与坐标微偏放大 |
+| **PCB Warning** | 109（`lib_footprint_issues: 79`、`silk_edge_clearance: 22`、`track_dangling: 6`、`silk_over_copper: 2`） | — | 原工程历史告警 |
+| **SCH ERC** | 42 Error（`wire_dangling: 35`、`label_dangling: 7`）+ 301 Warn（含 `endpoint_off_grid: 107`） | 11 Fatal（`MISSFOOTPRINT`）+ 97 Warn | 两者互补：KiCad 暴露原图离格，嘉立创暴露封装解绑 |
+| **旧格式升级能力** | `kicad-cli sch upgrade` 不支持 KiCad 5 `.sch`（仅支持 KiCad 6+）；`pcb upgrade` 可升级 `.kicad_pcb` | 依赖预处理后导入 | 证明纯 Node.js `kicad5-sanitizer` 具备不可替代性 |
+
 ---
 
 ## 三、下一步建议（S2–S3）
