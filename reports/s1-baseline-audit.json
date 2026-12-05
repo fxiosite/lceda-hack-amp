@@ -1,0 +1,4280 @@
+{
+  "timestamp": "2026-12-05T10:45:32.414Z",
+  "editorVersion": "4.1.126",
+  "documents": {
+    "schematics": [
+      {
+        "uuid": "64f3cb56086f3594",
+        "name": "Schematic1"
+      },
+      {
+        "uuid": "fc9dca7b2f5d7a46",
+        "name": "amp"
+      }
+    ],
+    "pages": [
+      {
+        "uuid": "ba8171d4a34888ec",
+        "name": "P1"
+      },
+      {
+        "uuid": "c9ba4bae942ab768",
+        "name": "amp"
+      }
+    ],
+    "pcbs": [
+      {
+        "uuid": "8d3e9c732ca8c9dc",
+        "name": "PCB1"
+      },
+      {
+        "uuid": "b8e37ffa212f499a",
+        "name": "amp"
+      }
+    ]
+  },
+  "schematic": {
+    "activePage": "amp",
+    "totalComponents": 109,
+    "bomComponents": 109,
+    "lcscBoundCount": 0,
+    "ercTotalItems": 108,
+    "ercByType": {
+      "fatalError::item": 11,
+      "warn::item": 97
+    },
+    "ercSample": [
+      {
+        "type": "fatalError",
+        "rule": "MISSFOOTPRINT",
+        "primitives": [
+          {
+            "primitiveId": "ie19",
+            "sheet": "c9ba4bae942ab768",
+            "name": "C2"
+          }
+        ]
+      },
+      {
+        "type": "fatalError",
+        "rule": "MISSFOOTPRINT",
+        "primitives": [
+          {
+            "primitiveId": "ie672",
+            "sheet": "c9ba4bae942ab768",
+            "name": "C1"
+          }
+        ]
+      },
+      {
+        "type": "fatalError",
+        "rule": "MISSFOOTPRINT",
+        "primitives": [
+          {
+            "primitiveId": "ie101",
+            "sheet": "c9ba4bae942ab768",
+            "name": "L2"
+          }
+        ]
+      },
+      {
+        "type": "fatalError",
+        "rule": "MISSFOOTPRINT",
+        "primitives": [
+          {
+            "primitiveId": "ie110",
+            "sheet": "c9ba4bae942ab768",
+            "name": "L3"
+          }
+        ]
+      },
+      {
+        "type": "fatalError",
+        "rule": "MISSFOOTPRINT",
+        "primitives": [
+          {
+            "primitiveId": "ie119",
+            "sheet": "c9ba4bae942ab768",
+            "name": "L1"
+          }
+        ]
+      },
+      {
+        "type": "fatalError",
+        "rule": "MISSFOOTPRINT",
+        "primitives": [
+          {
+            "primitiveId": "ie128",
+            "sheet": "c9ba4bae942ab768",
+            "name": "L4"
+          }
+        ]
+      },
+      {
+        "type": "fatalError",
+        "rule": "MISSFOOTPRINT",
+        "primitives": [
+          {
+            "primitiveId": "ie420",
+            "sheet": "c9ba4bae942ab768",
+            "name": "C31"
+          }
+        ]
+      },
+      {
+        "type": "fatalError",
+        "rule": "MISSFOOTPRINT",
+        "primitives": [
+          {
+            "primitiveId": "ie429",
+            "sheet": "c9ba4bae942ab768",
+            "name": "C32"
+          }
+        ]
+      },
+      {
+        "type": "fatalError",
+        "rule": "MISSFOOTPRINT",
+        "primitives": [
+          {
+            "primitiveId": "ie707",
+            "sheet": "c9ba4bae942ab768",
+            "name": "C10"
+          }
+        ]
+      },
+      {
+        "type": "fatalError",
+        "rule": "MISSFOOTPRINT",
+        "primitives": [
+          {
+            "primitiveId": "ie716",
+            "sheet": "c9ba4bae942ab768",
+            "name": "C7"
+          }
+        ]
+      }
+    ]
+  },
+  "pcb": {
+    "activePcb": "amp",
+    "totalComponents": 79,
+    "lcscBoundCount": 0,
+    "strictDrcPassed": false,
+    "drcGroupCount": 3,
+    "drcTotalViolations": 86,
+    "drcByRule": {
+      "Physical Error": 62,
+      "Connection Error": 23,
+      "Netlist Error": 1
+    },
+    "drcSample": [
+      {
+        "name": "Physical Error",
+        "list": [
+          {
+            "name": "Track",
+            "list": [
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e185"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err86",
+                    "position": {
+                      "x": 418.18897637795277,
+                      "y": -362.1653543307086
+                    },
+                    "name": "Default",
+                    "obj1": "ie880",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie880"
+                ],
+                "globalIndex": "err86",
+                "pos": {
+                  "x": 418.18897637795277,
+                  "y": -362.1653543307086
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e186"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err87",
+                    "position": {
+                      "x": 420,
+                      "y": -427.7755905511811
+                    },
+                    "name": "Default",
+                    "obj1": "ie881",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie881"
+                ],
+                "globalIndex": "err87",
+                "pos": {
+                  "x": 420,
+                  "y": -427.7755905511811
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e187"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err88",
+                    "position": {
+                      "x": 420,
+                      "y": -429.09448818897636
+                    },
+                    "name": "Default",
+                    "obj1": "ie882",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie882"
+                ],
+                "globalIndex": "err88",
+                "pos": {
+                  "x": 420,
+                  "y": -429.09448818897636
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e188"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err89",
+                    "position": {
+                      "x": 420,
+                      "y": -428.7795275590551
+                    },
+                    "name": "Default",
+                    "obj1": "ie883",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie883"
+                ],
+                "globalIndex": "err89",
+                "pos": {
+                  "x": 420,
+                  "y": -428.7795275590551
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e189"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err90",
+                    "position": {
+                      "x": 417.99212598425197,
+                      "y": -424.80314960629926
+                    },
+                    "name": "Default",
+                    "obj1": "ie884",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie884"
+                ],
+                "globalIndex": "err90",
+                "pos": {
+                  "x": 417.99212598425197,
+                  "y": -424.80314960629926
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e198"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "157.5mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err91",
+                    "position": {
+                      "x": 421.9685039370079,
+                      "y": -352.6968503937008
+                    },
+                    "name": "Default",
+                    "obj1": "ie893",
+                    "width": 15.748031496062993,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie893"
+                ],
+                "globalIndex": "err91",
+                "pos": {
+                  "x": 421.9685039370079,
+                  "y": -352.6968503937008
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e199"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "157.5mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err92",
+                    "position": {
+                      "x": 421.35826771653547,
+                      "y": -358.996062992126
+                    },
+                    "name": "Default",
+                    "obj1": "ie894",
+                    "width": 15.748031496062993,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie894"
+                ],
+                "globalIndex": "err92",
+                "pos": {
+                  "x": 421.35826771653547,
+                  "y": -358.996062992126
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e200"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "157.5mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err93",
+                    "position": {
+                      "x": 420.3937007874016,
+                      "y": -359.96062992125985
+                    },
+                    "name": "Default",
+                    "obj1": "ie895",
+                    "width": 15.748031496062993,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie895"
+                ],
+                "globalIndex": "err93",
+                "pos": {
+                  "x": 420.3937007874016,
+                  "y": -359.96062992125985
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e201"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "157.5mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err94",
+                    "position": {
+                      "x": 420.8661417322835,
+                      "y": -431.61417322834643
+                    },
+                    "name": "Default",
+                    "obj1": "ie896",
+                    "width": 15.748031496062993,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie896"
+                ],
+                "globalIndex": "err94",
+                "pos": {
+                  "x": 420.8661417322835,
+                  "y": -431.61417322834643
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e253"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "157.5mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err95",
+                    "position": {
+                      "x": 421.9685039370079,
+                      "y": -394.6850393700788
+                    },
+                    "name": "Default",
+                    "obj1": "ie948",
+                    "width": 15.748031496062993,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie948"
+                ],
+                "globalIndex": "err95",
+                "pos": {
+                  "x": 421.9685039370079,
+                  "y": -394.6850393700788
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e260"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err96",
+                    "position": {
+                      "x": 335.0787401574803,
+                      "y": -280.78740157480314
+                    },
+                    "name": "Default",
+                    "obj1": "ie955",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie955"
+                ],
+                "globalIndex": "err96",
+                "pos": {
+                  "x": 335.0787401574803,
+                  "y": -280.78740157480314
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e261"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err97",
+                    "position": {
+                      "x": 331.35826771653547,
+                      "y": -280.78740157480314
+                    },
+                    "name": "Default",
+                    "obj1": "ie956",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie956"
+                ],
+                "globalIndex": "err97",
+                "pos": {
+                  "x": 331.35826771653547,
+                  "y": -280.78740157480314
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e262"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err98",
+                    "position": {
+                      "x": 345.11811023622045,
+                      "y": -290
+                    },
+                    "name": "Default",
+                    "obj1": "ie957",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie957"
+                ],
+                "globalIndex": "err98",
+                "pos": {
+                  "x": 345.11811023622045,
+                  "y": -290
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e263"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err99",
+                    "position": {
+                      "x": 344.6259842519685,
+                      "y": -280.78740157480314
+                    },
+                    "name": "Default",
+                    "obj1": "ie958",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie958"
+                ],
+                "globalIndex": "err99",
+                "pos": {
+                  "x": 344.6259842519685,
+                  "y": -280.78740157480314
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e264"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err100",
+                    "position": {
+                      "x": 350.3346456692914,
+                      "y": -285.2165354330708
+                    },
+                    "name": "Default",
+                    "obj1": "ie959",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie959"
+                ],
+                "globalIndex": "err100",
+                "pos": {
+                  "x": 350.3346456692914,
+                  "y": -285.2165354330708
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e265"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err101",
+                    "position": {
+                      "x": 310.62992125984255,
+                      "y": -280.78740157480314
+                    },
+                    "name": "Default",
+                    "obj1": "ie960",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie960"
+                ],
+                "globalIndex": "err101",
+                "pos": {
+                  "x": 310.62992125984255,
+                  "y": -280.78740157480314
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e266"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err102",
+                    "position": {
+                      "x": 290.8464566929134,
+                      "y": -284.3897637795276
+                    },
+                    "name": "Default",
+                    "obj1": "ie961",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie961"
+                ],
+                "globalIndex": "err102",
+                "pos": {
+                  "x": 290.8464566929134,
+                  "y": -284.3897637795276
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e267"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err103",
+                    "position": {
+                      "x": 287.244094488189,
+                      "y": -293.7598425196851
+                    },
+                    "name": "Default",
+                    "obj1": "ie962",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie962"
+                ],
+                "globalIndex": "err103",
+                "pos": {
+                  "x": 287.244094488189,
+                  "y": -293.7598425196851
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e305"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "157.5mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err104",
+                    "position": {
+                      "x": 407.7646968503937,
+                      "y": -299.49698031496064
+                    },
+                    "name": "Default",
+                    "obj1": "ie1004",
+                    "width": 15.748031496062993,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1004"
+                ],
+                "globalIndex": "err104",
+                "pos": {
+                  "x": 407.7646968503937,
+                  "y": -299.49698031496064
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e306"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err105",
+                    "position": {
+                      "x": 402.1298523622047,
+                      "y": -293.90261614173227
+                    },
+                    "name": "Default",
+                    "obj1": "ie1005",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1005"
+                ],
+                "globalIndex": "err105",
+                "pos": {
+                  "x": 402.1298523622047,
+                  "y": -293.90261614173227
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e307"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "157.5mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err106",
+                    "position": {
+                      "x": 421.9685039370079,
+                      "y": -340.1968503937008
+                    },
+                    "name": "Default",
+                    "obj1": "ie1006",
+                    "width": 15.748031496062993,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1006"
+                ],
+                "globalIndex": "err106",
+                "pos": {
+                  "x": 421.9685039370079,
+                  "y": -340.1968503937008
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e308"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "157.5mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err107",
+                    "position": {
+                      "x": 421.9685039370079,
+                      "y": -429.01574803149606
+                    },
+                    "name": "Default",
+                    "obj1": "ie1007",
+                    "width": 15.748031496062993,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1007"
+                ],
+                "globalIndex": "err107",
+                "pos": {
+                  "x": 421.9685039370079,
+                  "y": -429.01574803149606
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e309"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "157.5mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err108",
+                    "position": {
+                      "x": 407.7646968503937,
+                      "y": -487.904592519685
+                    },
+                    "name": "Default",
+                    "obj1": "ie1008",
+                    "width": 15.748031496062993,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1008"
+                ],
+                "globalIndex": "err108",
+                "pos": {
+                  "x": 407.7646968503937,
+                  "y": -487.904592519685
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e310"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "157.5mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err109",
+                    "position": {
+                      "x": 421.93987992125983,
+                      "y": -456.3190098425197
+                    },
+                    "name": "Default",
+                    "obj1": "ie1009",
+                    "width": 15.748031496062993,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1009"
+                ],
+                "globalIndex": "err109",
+                "pos": {
+                  "x": 421.93987992125983,
+                  "y": -456.3190098425197
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e311"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "157.5mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err110",
+                    "position": {
+                      "x": 421.9685039370079,
+                      "y": -394.83810629921265
+                    },
+                    "name": "Default",
+                    "obj1": "ie1010",
+                    "width": 15.748031496062993,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1010"
+                ],
+                "globalIndex": "err110",
+                "pos": {
+                  "x": 421.9685039370079,
+                  "y": -394.83810629921265
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e312"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err111",
+                    "position": {
+                      "x": 356.3582677165354,
+                      "y": -280.78740157480314
+                    },
+                    "name": "Default",
+                    "obj1": "ie1011",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1011"
+                ],
+                "globalIndex": "err111",
+                "pos": {
+                  "x": 356.3582677165354,
+                  "y": -280.78740157480314
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e313"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err112",
+                    "position": {
+                      "x": 405.22742716535436,
+                      "y": -296.95971062992123
+                    },
+                    "name": "Default",
+                    "obj1": "ie1012",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1012"
+                ],
+                "globalIndex": "err112",
+                "pos": {
+                  "x": 405.22742716535436,
+                  "y": -296.95971062992123
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e314"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err113",
+                    "position": {
+                      "x": 363.08672834645677,
+                      "y": -290.4565787401575
+                    },
+                    "name": "Default",
+                    "obj1": "ie1013",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1013"
+                ],
+                "globalIndex": "err113",
+                "pos": {
+                  "x": 363.08672834645677,
+                  "y": -290.4565787401575
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e315"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err114",
+                    "position": {
+                      "x": 375.24213779527565,
+                      "y": -281.7005590551181
+                    },
+                    "name": "Default",
+                    "obj1": "ie1014",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1014"
+                ],
+                "globalIndex": "err114",
+                "pos": {
+                  "x": 375.24213779527565,
+                  "y": -281.7005590551181
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e316"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err115",
+                    "position": {
+                      "x": 400.64960629921256,
+                      "y": -495.0196850393701
+                    },
+                    "name": "Default",
+                    "obj1": "ie1015",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1015"
+                ],
+                "globalIndex": "err115",
+                "pos": {
+                  "x": 400.64960629921256,
+                  "y": -495.0196850393701
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e317"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err116",
+                    "position": {
+                      "x": 380.90551181102364,
+                      "y": -501.8503937007874
+                    },
+                    "name": "Default",
+                    "obj1": "ie1016",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1016"
+                ],
+                "globalIndex": "err116",
+                "pos": {
+                  "x": 380.90551181102364,
+                  "y": -501.8503937007874
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e318"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err117",
+                    "position": {
+                      "x": 361.16141732283467,
+                      "y": -495.0196850393701
+                    },
+                    "name": "Default",
+                    "obj1": "ie1017",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1017"
+                ],
+                "globalIndex": "err117",
+                "pos": {
+                  "x": 361.16141732283467,
+                  "y": -495.0196850393701
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(CON1-Pad1)): e509"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err118",
+                    "position": {
+                      "x": 351.003937007874,
+                      "y": -262.20472440944883
+                    },
+                    "name": "Default",
+                    "obj1": "ie1223",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1223"
+                ],
+                "globalIndex": "err118",
+                "pos": {
+                  "x": 351.003937007874,
+                  "y": -262.20472440944883
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(CON1-Pad1)): e510"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err119",
+                    "position": {
+                      "x": 524.4920570866141,
+                      "y": -275.31993897637795
+                    },
+                    "name": "Default",
+                    "obj1": "ie1224",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1224"
+                ],
+                "globalIndex": "err119",
+                "pos": {
+                  "x": 524.4920570866141,
+                  "y": -275.31993897637795
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(CON1-Pad1)): e511"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err120",
+                    "position": {
+                      "x": 536.880970472441,
+                      "y": -287.66837204724413
+                    },
+                    "name": "Default",
+                    "obj1": "ie1225",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1225"
+                ],
+                "globalIndex": "err120",
+                "pos": {
+                  "x": 536.880970472441,
+                  "y": -287.66837204724413
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(CON1-Pad1)): e512"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err121",
+                    "position": {
+                      "x": 436.2598425196851,
+                      "y": -262.20472440944883
+                    },
+                    "name": "Default",
+                    "obj1": "ie1226",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1226"
+                ],
+                "globalIndex": "err121",
+                "pos": {
+                  "x": 436.2598425196851,
+                  "y": -262.20472440944883
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(CON1-Pad1)): e513"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err122",
+                    "position": {
+                      "x": 305.0393700787402,
+                      "y": -262.20472440944883
+                    },
+                    "name": "Default",
+                    "obj1": "ie1227",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1227"
+                ],
+                "globalIndex": "err122",
+                "pos": {
+                  "x": 305.0393700787402,
+                  "y": -262.20472440944883
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(CON1-Pad1)): e514"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err123",
+                    "position": {
+                      "x": 280.57086614173227,
+                      "y": -270.49212598425197
+                    },
+                    "name": "Default",
+                    "obj1": "ie1228",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1228"
+                ],
+                "globalIndex": "err123",
+                "pos": {
+                  "x": 280.57086614173227,
+                  "y": -270.49212598425197
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(CON1-Pad1)): e515"
+                },
+                "layer": "Bottom Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err124",
+                    "position": {
+                      "x": 272.2834645669291,
+                      "y": -289.03543307086613
+                    },
+                    "name": "Default",
+                    "obj1": "ie1229",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      2
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1229"
+                ],
+                "globalIndex": "err124",
+                "pos": {
+                  "x": 272.2834645669291,
+                  "y": -289.03543307086613
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C36-Pad2)): e529"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err125",
+                    "position": {
+                      "x": 523.1457322834646,
+                      "y": -448.15458267716537
+                    },
+                    "name": "Default",
+                    "obj1": "ie1243",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1243"
+                ],
+                "globalIndex": "err125",
+                "pos": {
+                  "x": 523.1457322834646,
+                  "y": -448.15458267716537
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C33-Pad2)): e841"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err126",
+                    "position": {
+                      "x": 508.58267716535437,
+                      "y": -325.3937007874016
+                    },
+                    "name": "Default",
+                    "obj1": "ie1556",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1556"
+                ],
+                "globalIndex": "err126",
+                "pos": {
+                  "x": 508.58267716535437,
+                  "y": -325.3937007874016
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C33-Pad2)): e849"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err127",
+                    "position": {
+                      "x": 510.5206023622047,
+                      "y": -327.331625984252
+                    },
+                    "name": "Default",
+                    "obj1": "ie1564",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1564"
+                ],
+                "globalIndex": "err127",
+                "pos": {
+                  "x": 510.5206023622047,
+                  "y": -327.331625984252
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C33-Pad2)): e850"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err128",
+                    "position": {
+                      "x": 554.0702755905513,
+                      "y": -352.33358070866143
+                    },
+                    "name": "Default",
+                    "obj1": "ie1565",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1565"
+                ],
+                "globalIndex": "err128",
+                "pos": {
+                  "x": 554.0702755905513,
+                  "y": -352.33358070866143
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C33-Pad2)): e851"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err129",
+                    "position": {
+                      "x": 556.1614173228347,
+                      "y": -352.3622047244095
+                    },
+                    "name": "Default",
+                    "obj1": "ie1566",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1566"
+                ],
+                "globalIndex": "err129",
+                "pos": {
+                  "x": 556.1614173228347,
+                  "y": -352.3622047244095
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C33-Pad2)): e852"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err130",
+                    "position": {
+                      "x": 499.21259842519686,
+                      "y": -307.61811023622045
+                    },
+                    "name": "Default",
+                    "obj1": "ie1567",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1567"
+                ],
+                "globalIndex": "err130",
+                "pos": {
+                  "x": 499.21259842519686,
+                  "y": -307.61811023622045
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C33-Pad2)): e853"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err131",
+                    "position": {
+                      "x": 499.3110236220473,
+                      "y": -316.12204724409446
+                    },
+                    "name": "Default",
+                    "obj1": "ie1568",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1568"
+                ],
+                "globalIndex": "err131",
+                "pos": {
+                  "x": 499.3110236220473,
+                  "y": -316.12204724409446
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C34-Pad2)): e854"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err132",
+                    "position": {
+                      "x": 545.3740157480315,
+                      "y": -372.0472440944882
+                    },
+                    "name": "Default",
+                    "obj1": "ie1569",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1569"
+                ],
+                "globalIndex": "err132",
+                "pos": {
+                  "x": 545.3740157480315,
+                  "y": -372.0472440944882
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C34-Pad2)): e855"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err133",
+                    "position": {
+                      "x": 531.8897637795276,
+                      "y": -372.0472440944882
+                    },
+                    "name": "Default",
+                    "obj1": "ie1570",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1570"
+                ],
+                "globalIndex": "err133",
+                "pos": {
+                  "x": 531.8897637795276,
+                  "y": -372.0472440944882
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C34-Pad2)): e856"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err134",
+                    "position": {
+                      "x": 519.6850393700788,
+                      "y": -372.0472440944882
+                    },
+                    "name": "Default",
+                    "obj1": "ie1571",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1571"
+                ],
+                "globalIndex": "err134",
+                "pos": {
+                  "x": 519.6850393700788,
+                  "y": -372.0472440944882
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C34-Pad2)): e857"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err135",
+                    "position": {
+                      "x": 504.33070866141736,
+                      "y": -367.1259842519685
+                    },
+                    "name": "Default",
+                    "obj1": "ie1572",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1572"
+                ],
+                "globalIndex": "err135",
+                "pos": {
+                  "x": 504.33070866141736,
+                  "y": -367.1259842519685
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C34-Pad2)): e864"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err136",
+                    "position": {
+                      "x": 533.0708661417323,
+                      "y": -372.0472440944882
+                    },
+                    "name": "Default",
+                    "obj1": "ie1579",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1579"
+                ],
+                "globalIndex": "err136",
+                "pos": {
+                  "x": 533.0708661417323,
+                  "y": -372.0472440944882
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C34-Pad2)): e865"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err137",
+                    "position": {
+                      "x": 504.13385826771656,
+                      "y": -367.1259842519685
+                    },
+                    "name": "Default",
+                    "obj1": "ie1580",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1580"
+                ],
+                "globalIndex": "err137",
+                "pos": {
+                  "x": 504.13385826771656,
+                  "y": -367.1259842519685
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C35-Pad2)): e866"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err138",
+                    "position": {
+                      "x": 545.5905511811023,
+                      "y": -415.35433070866145
+                    },
+                    "name": "Default",
+                    "obj1": "ie1581",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1581"
+                ],
+                "globalIndex": "err138",
+                "pos": {
+                  "x": 545.5905511811023,
+                  "y": -415.35433070866145
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C35-Pad2)): e867"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err139",
+                    "position": {
+                      "x": 530.9448818897638,
+                      "y": -415.35433070866145
+                    },
+                    "name": "Default",
+                    "obj1": "ie1582",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1582"
+                ],
+                "globalIndex": "err139",
+                "pos": {
+                  "x": 530.9448818897638,
+                  "y": -415.35433070866145
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C35-Pad2)): e868"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err140",
+                    "position": {
+                      "x": 518.5236220472441,
+                      "y": -415.35433070866145
+                    },
+                    "name": "Default",
+                    "obj1": "ie1583",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1583"
+                ],
+                "globalIndex": "err140",
+                "pos": {
+                  "x": 518.5236220472441,
+                  "y": -415.35433070866145
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C35-Pad2)): e869"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err141",
+                    "position": {
+                      "x": 504.33070866141736,
+                      "y": -420.27559055118115
+                    },
+                    "name": "Default",
+                    "obj1": "ie1584",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1584"
+                ],
+                "globalIndex": "err141",
+                "pos": {
+                  "x": 504.33070866141736,
+                  "y": -420.27559055118115
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C35-Pad2)): e876"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err142",
+                    "position": {
+                      "x": 533.0708661417323,
+                      "y": -415.35433070866145
+                    },
+                    "name": "Default",
+                    "obj1": "ie1591",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1591"
+                ],
+                "globalIndex": "err142",
+                "pos": {
+                  "x": 533.0708661417323,
+                  "y": -415.35433070866145
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C35-Pad2)): e877"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err143",
+                    "position": {
+                      "x": 504.13385826771656,
+                      "y": -420.27559055118115
+                    },
+                    "name": "Default",
+                    "obj1": "ie1592",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1592"
+                ],
+                "globalIndex": "err143",
+                "pos": {
+                  "x": 504.13385826771656,
+                  "y": -420.27559055118115
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C36-Pad2)): e880"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err144",
+                    "position": {
+                      "x": 556.4960629921259,
+                      "y": -435.0393700787402
+                    },
+                    "name": "Default",
+                    "obj1": "ie1595",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1595"
+                ],
+                "globalIndex": "err144",
+                "pos": {
+                  "x": 556.4960629921259,
+                  "y": -435.0393700787402
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C36-Pad2)): e881"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err145",
+                    "position": {
+                      "x": 510.85524803149605,
+                      "y": -460.404592519685
+                    },
+                    "name": "Default",
+                    "obj1": "ie1596",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1596"
+                ],
+                "globalIndex": "err145",
+                "pos": {
+                  "x": 510.85524803149605,
+                  "y": -460.404592519685
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C36-Pad2)): e882"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err146",
+                    "position": {
+                      "x": 499.21259842519686,
+                      "y": -480.11811023622056
+                    },
+                    "name": "Default",
+                    "obj1": "ie1597",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1597"
+                ],
+                "globalIndex": "err146",
+                "pos": {
+                  "x": 499.21259842519686,
+                  "y": -480.11811023622056
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              },
+              {
+                "visible": true,
+                "errorType": "Physical Error",
+                "errorObjType": "Track",
+                "ruleName": "Default",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C36-Pad2)): e883"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} stroke width is {width}, should be {shouldBe}",
+                  "param": {
+                    "width": "118.1mil",
+                    "shouldBe": "10mil ~ 100mil",
+                    "obj1": "Object 1",
+                    "type": "TrackError"
+                  },
+                  "errData": {
+                    "globalIndex": "err147",
+                    "position": {
+                      "x": 499.3110236220473,
+                      "y": -471.9488188976378
+                    },
+                    "name": "Default",
+                    "obj1": "ie1598",
+                    "width": 11.811023622047244,
+                    "minWidth": 1,
+                    "maxWidth": 10,
+                    "layerIds": [
+                      1
+                    ]
+                  }
+                },
+                "objs": [
+                  "ie1598"
+                ],
+                "globalIndex": "err147",
+                "pos": {
+                  "x": 499.3110236220473,
+                  "y": -471.9488188976378
+                },
+                "parentId": "DRCTab|_|Errors|_|Physical Error|_|Track"
+              }
+            ],
+            "count": 62,
+            "title": [
+              "Track",
+              "(62)"
+            ],
+            "visible": true
+          }
+        ],
+        "visible": true,
+        "count": 62,
+        "title": [
+          "Physical Error",
+          "(62)"
+        ]
+      },
+      {
+        "name": "Connection Error",
+        "list": [
+          {
+            "name": "/IN_R",
+            "list": [
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "Track",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(/IN_R): e410"
+                },
+                "isFree": false,
+                "net": "/IN_R",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err149",
+                    "position": {
+                      "x": 222.8433661417323,
+                      "y": -509.9693503937008
+                    },
+                    "name": "Common",
+                    "obj1": "ie1123",
+                    "obj1Type": "Track",
+                    "net": "/IN_R",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(/IN_R): e410"
+                  }
+                },
+                "objs": [
+                  "ie1123"
+                ],
+                "globalIndex": "err149",
+                "pos": {
+                  "x": 222.8433661417323,
+                  "y": -509.9693503937008
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/IN_R"
+              },
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "Track",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(/IN_R): e402"
+                },
+                "isFree": false,
+                "net": "/IN_R",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err150",
+                    "position": {
+                      "x": 261.1961181102362,
+                      "y": -529.7743838582677
+                    },
+                    "name": "Common",
+                    "obj1": "ie1115",
+                    "obj1Type": "Track",
+                    "net": "/IN_R",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(/IN_R): e402"
+                  }
+                },
+                "objs": [
+                  "ie1115"
+                ],
+                "globalIndex": "err150",
+                "pos": {
+                  "x": 261.1961181102362,
+                  "y": -529.7743838582677
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/IN_R"
+              },
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "Track",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(/IN_R): e401"
+                },
+                "isFree": false,
+                "net": "/IN_R",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err151",
+                    "position": {
+                      "x": 477.7436437007874,
+                      "y": -529.7744547244095
+                    },
+                    "name": "Common",
+                    "obj1": "ie1114",
+                    "obj1Type": "Track",
+                    "net": "/IN_R",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(/IN_R): e401"
+                  }
+                },
+                "objs": [
+                  "ie1114"
+                ],
+                "globalIndex": "err151",
+                "pos": {
+                  "x": 477.7436437007874,
+                  "y": -529.7744547244095
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/IN_R"
+              },
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "Track",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(/IN_R): e404"
+                },
+                "isFree": false,
+                "net": "/IN_R",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err152",
+                    "position": {
+                      "x": 510.3936968503937,
+                      "y": -515.7480295275591
+                    },
+                    "name": "Common",
+                    "obj1": "ie1117",
+                    "obj1Type": "Track",
+                    "net": "/IN_R",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(/IN_R): e404"
+                  }
+                },
+                "objs": [
+                  "ie1117"
+                ],
+                "globalIndex": "err152",
+                "pos": {
+                  "x": 510.3936968503937,
+                  "y": -515.7480295275591
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/IN_R"
+              },
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "Track",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(/IN_R): e403"
+                },
+                "isFree": false,
+                "net": "/IN_R",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err153",
+                    "position": {
+                      "x": 546.4173228346457,
+                      "y": -501.7322834645669
+                    },
+                    "name": "Common",
+                    "obj1": "ie1116",
+                    "obj1Type": "Track",
+                    "net": "/IN_R",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(/IN_R): e403"
+                  }
+                },
+                "objs": [
+                  "ie1116"
+                ],
+                "globalIndex": "err153",
+                "pos": {
+                  "x": 546.4173228346457,
+                  "y": -501.7322834645669
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/IN_R"
+              }
+            ],
+            "doNotTranslate": true,
+            "count": 5,
+            "title": "/IN_R (5)",
+            "visible": true
+          },
+          {
+            "name": "VCC",
+            "list": [
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "SMD Pad",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "SMD Pad",
+                  "suffix": "(VCC): C30_1"
+                },
+                "isFree": false,
+                "net": "VCC",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err154",
+                    "position": {
+                      "x": 422.04724396850395,
+                      "y": -469.29133858267716
+                    },
+                    "name": "Common",
+                    "obj1": "ie215ie11",
+                    "obj1Type": "SMD Pad",
+                    "net": "VCC",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(VCC): C30_1"
+                  }
+                },
+                "objs": [
+                  "ie215ie11"
+                ],
+                "globalIndex": "err154",
+                "pos": {
+                  "x": 422.04724396850395,
+                  "y": -469.29133858267716
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|VCC"
+              },
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "SMD Pad",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "SMD Pad",
+                  "suffix": "(VCC): C28_1"
+                },
+                "isFree": false,
+                "net": "VCC",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err155",
+                    "position": {
+                      "x": 422.04724396850395,
+                      "y": -460.62992125984255
+                    },
+                    "name": "Common",
+                    "obj1": "ie205ie11",
+                    "obj1Type": "SMD Pad",
+                    "net": "VCC",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(VCC): C28_1"
+                  }
+                },
+                "objs": [
+                  "ie205ie11"
+                ],
+                "globalIndex": "err155",
+                "pos": {
+                  "x": 422.04724396850395,
+                  "y": -460.62992125984255
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|VCC"
+              },
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "TH Pad",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "TH Pad",
+                  "suffix": "(VCC): C32_1"
+                },
+                "isFree": false,
+                "net": "VCC",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err156",
+                    "position": {
+                      "x": 407.48031496063,
+                      "y": -488.18897637795277
+                    },
+                    "name": "Common",
+                    "obj1": "ie0ie202",
+                    "obj1Type": "TH Pad",
+                    "net": "VCC",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(VCC): C32_1"
+                  }
+                },
+                "objs": [
+                  "ie0ie202"
+                ],
+                "globalIndex": "err156",
+                "pos": {
+                  "x": 407.48031496063,
+                  "y": -488.18897637795277
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|VCC"
+              },
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "Via",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "Via",
+                  "suffix": "(VCC): e273"
+                },
+                "isFree": false,
+                "net": "VCC",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err157",
+                    "position": {
+                      "x": 416.61417300000005,
+                      "y": -469.291339
+                    },
+                    "name": "Common",
+                    "obj1": "ie979",
+                    "obj1Type": "Via",
+                    "net": "VCC",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(VCC): e273"
+                  }
+                },
+                "objs": [
+                  "ie979"
+                ],
+                "globalIndex": "err157",
+                "pos": {
+                  "x": 416.61417300000005,
+                  "y": -469.291339
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|VCC"
+              },
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "Track",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e315"
+                },
+                "isFree": false,
+                "net": "VCC",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err158",
+                    "position": {
+                      "x": 375.24213779527565,
+                      "y": -281.7005590551181
+                    },
+                    "name": "Common",
+                    "obj1": "ie1014",
+                    "obj1Type": "Track",
+                    "net": "VCC",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(VCC): e315"
+                  }
+                },
+                "objs": [
+                  "ie1014"
+                ],
+                "globalIndex": "err158",
+                "pos": {
+                  "x": 375.24213779527565,
+                  "y": -281.7005590551181
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|VCC"
+              },
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "Track",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(VCC): e306"
+                },
+                "isFree": false,
+                "net": "VCC",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err159",
+                    "position": {
+                      "x": 402.1298523622047,
+                      "y": -293.90261614173227
+                    },
+                    "name": "Common",
+                    "obj1": "ie1005",
+                    "obj1Type": "Track",
+                    "net": "VCC",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(VCC): e306"
+                  }
+                },
+                "objs": [
+                  "ie1005"
+                ],
+                "globalIndex": "err159",
+                "pos": {
+                  "x": 402.1298523622047,
+                  "y": -293.90261614173227
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|VCC"
+              }
+            ],
+            "doNotTranslate": true,
+            "count": 6,
+            "title": "VCC (6)",
+            "visible": true
+          },
+          {
+            "name": "/IN_L",
+            "list": [
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "Track",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(/IN_L): e452"
+                },
+                "isFree": false,
+                "net": "/IN_L",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err160",
+                    "position": {
+                      "x": 233.34258267716535,
+                      "y": -511.5304507874016
+                    },
+                    "name": "Common",
+                    "obj1": "ie1166",
+                    "obj1Type": "Track",
+                    "net": "/IN_L",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(/IN_L): e452"
+                  }
+                },
+                "objs": [
+                  "ie1166"
+                ],
+                "globalIndex": "err160",
+                "pos": {
+                  "x": 233.34258267716535,
+                  "y": -511.5304507874016
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/IN_L"
+              },
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "Track",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(/IN_L): e451"
+                },
+                "isFree": false,
+                "net": "/IN_L",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err161",
+                    "position": {
+                      "x": 367.0866141732284,
+                      "y": -524.6456653543307
+                    },
+                    "name": "Common",
+                    "obj1": "ie1165",
+                    "obj1Type": "Track",
+                    "net": "/IN_L",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(/IN_L): e451"
+                  }
+                },
+                "objs": [
+                  "ie1165"
+                ],
+                "globalIndex": "err161",
+                "pos": {
+                  "x": 367.0866141732284,
+                  "y": -524.6456653543307
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/IN_L"
+              }
+            ],
+            "doNotTranslate": true,
+            "count": 2,
+            "title": "/IN_L (2)",
+            "visible": true
+          },
+          {
+            "name": "Net-(CON1-Pad1)",
+            "list": [
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "Track",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(CON1-Pad1)): e512"
+                },
+                "isFree": false,
+                "net": "Net-(CON1-Pad1)",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err162",
+                    "position": {
+                      "x": 436.2598425196851,
+                      "y": -262.20472440944883
+                    },
+                    "name": "Common",
+                    "obj1": "ie1226",
+                    "obj1Type": "Track",
+                    "net": "Net-(CON1-Pad1)",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(Net-(CON1-Pad1)): e512"
+                  }
+                },
+                "objs": [
+                  "ie1226"
+                ],
+                "globalIndex": "err162",
+                "pos": {
+                  "x": 436.2598425196851,
+                  "y": -262.20472440944883
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|Net-(CON1-Pad1)"
+              },
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "Track",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(CON1-Pad1)): e510"
+                },
+                "isFree": false,
+                "net": "Net-(CON1-Pad1)",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err163",
+                    "position": {
+                      "x": 524.4920570866141,
+                      "y": -275.31993897637795
+                    },
+                    "name": "Common",
+                    "obj1": "ie1224",
+                    "obj1Type": "Track",
+                    "net": "Net-(CON1-Pad1)",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(Net-(CON1-Pad1)): e510"
+                  }
+                },
+                "objs": [
+                  "ie1224"
+                ],
+                "globalIndex": "err163",
+                "pos": {
+                  "x": 524.4920570866141,
+                  "y": -275.31993897637795
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|Net-(CON1-Pad1)"
+              }
+            ],
+            "doNotTranslate": true,
+            "count": 2,
+            "title": "Net-(CON1-Pad1) (2)",
+            "visible": true
+          },
+          {
+            "name": "Net-(C19-Pad1)",
+            "list": [
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "SMD Pad",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "SMD Pad",
+                  "suffix": "(Net-(C19-Pad1)): C19_1"
+                },
+                "isFree": false,
+                "net": "Net-(C19-Pad1)",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err164",
+                    "position": {
+                      "x": 440.944882015748,
+                      "y": -340.55118110236214
+                    },
+                    "name": "Common",
+                    "obj1": "ie180ie11",
+                    "obj1Type": "SMD Pad",
+                    "net": "Net-(C19-Pad1)",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(Net-(C19-Pad1)): C19_1"
+                  }
+                },
+                "objs": [
+                  "ie180ie11"
+                ],
+                "globalIndex": "err164",
+                "pos": {
+                  "x": 440.944882015748,
+                  "y": -340.55118110236214
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|Net-(C19-Pad1)"
+              },
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "SMD Pad",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "SMD Pad",
+                  "suffix": "(Net-(C19-Pad1)): L1_1"
+                },
+                "isFree": false,
+                "net": "Net-(C19-Pad1)",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err165",
+                    "position": {
+                      "x": 458.6614176929134,
+                      "y": -299.21259842519686
+                    },
+                    "name": "Common",
+                    "obj1": "ie50ie19",
+                    "obj1Type": "SMD Pad",
+                    "net": "Net-(C19-Pad1)",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(Net-(C19-Pad1)): L1_1"
+                  }
+                },
+                "objs": [
+                  "ie50ie19"
+                ],
+                "globalIndex": "err165",
+                "pos": {
+                  "x": 458.6614176929134,
+                  "y": -299.21259842519686
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|Net-(C19-Pad1)"
+              }
+            ],
+            "doNotTranslate": true,
+            "count": 2,
+            "title": "Net-(C19-Pad1) (2)",
+            "visible": true
+          },
+          {
+            "name": "Net-(C36-Pad2)",
+            "list": [
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "Track",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C36-Pad2)): e879"
+                },
+                "isFree": false,
+                "net": "Net-(C36-Pad2)",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err166",
+                    "position": {
+                      "x": 532.8740157480315,
+                      "y": -438.38582677165357
+                    },
+                    "name": "Common",
+                    "obj1": "ie1594",
+                    "obj1Type": "Track",
+                    "net": "Net-(C36-Pad2)",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(Net-(C36-Pad2)): e879"
+                  }
+                },
+                "objs": [
+                  "ie1594"
+                ],
+                "globalIndex": "err166",
+                "pos": {
+                  "x": 532.8740157480315,
+                  "y": -438.38582677165357
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|Net-(C36-Pad2)"
+              },
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "TH Pad",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "TH Pad",
+                  "suffix": "(Net-(C36-Pad2)): P4_1"
+                },
+                "isFree": false,
+                "net": "Net-(C36-Pad2)",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err167",
+                    "position": {
+                      "x": 557.0866141732283,
+                      "y": -435.03937007874015
+                    },
+                    "name": "Common",
+                    "obj1": "ie65ie32",
+                    "obj1Type": "TH Pad",
+                    "net": "Net-(C36-Pad2)",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(Net-(C36-Pad2)): P4_1"
+                  }
+                },
+                "objs": [
+                  "ie65ie32"
+                ],
+                "globalIndex": "err167",
+                "pos": {
+                  "x": 557.0866141732283,
+                  "y": -435.03937007874015
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|Net-(C36-Pad2)"
+              }
+            ],
+            "doNotTranslate": true,
+            "count": 2,
+            "title": "Net-(C36-Pad2) (2)",
+            "visible": true
+          },
+          {
+            "name": "Net-(C22-Pad1)",
+            "list": [
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "Track",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C22-Pad1)): e817"
+                },
+                "isFree": false,
+                "net": "Net-(C22-Pad1)",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err168",
+                    "position": {
+                      "x": 443.8868858267717,
+                      "y": -452.3076751968504
+                    },
+                    "name": "Common",
+                    "obj1": "ie1532",
+                    "obj1Type": "Track",
+                    "net": "Net-(C22-Pad1)",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(Net-(C22-Pad1)): e817"
+                  }
+                },
+                "objs": [
+                  "ie1532"
+                ],
+                "globalIndex": "err168",
+                "pos": {
+                  "x": 443.8868858267717,
+                  "y": -452.3076751968504
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|Net-(C22-Pad1)"
+              },
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "SMD Pad",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "SMD Pad",
+                  "suffix": "(Net-(C22-Pad1)): L4_1"
+                },
+                "isFree": false,
+                "net": "Net-(C22-Pad1)",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err169",
+                    "position": {
+                      "x": 458.6614176929134,
+                      "y": -488.1889763779528
+                    },
+                    "name": "Common",
+                    "obj1": "ie35ie19",
+                    "obj1Type": "SMD Pad",
+                    "net": "Net-(C22-Pad1)",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(Net-(C22-Pad1)): L4_1"
+                  }
+                },
+                "objs": [
+                  "ie35ie19"
+                ],
+                "globalIndex": "err169",
+                "pos": {
+                  "x": 458.6614176929134,
+                  "y": -488.1889763779528
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|Net-(C22-Pad1)"
+              }
+            ],
+            "doNotTranslate": true,
+            "count": 2,
+            "title": "Net-(C22-Pad1) (2)",
+            "visible": true
+          },
+          {
+            "name": "Net-(C33-Pad2)",
+            "list": [
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "Track",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(Net-(C33-Pad2)): e846"
+                },
+                "isFree": false,
+                "net": "Net-(C33-Pad2)",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err170",
+                    "position": {
+                      "x": 533.4645669291339,
+                      "y": -348.4251968503937
+                    },
+                    "name": "Common",
+                    "obj1": "ie1561",
+                    "obj1Type": "Track",
+                    "net": "Net-(C33-Pad2)",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(Net-(C33-Pad2)): e846"
+                  }
+                },
+                "objs": [
+                  "ie1561"
+                ],
+                "globalIndex": "err170",
+                "pos": {
+                  "x": 533.4645669291339,
+                  "y": -348.4251968503937
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|Net-(C33-Pad2)"
+              },
+              {
+                "visible": true,
+                "errorType": "Connection Error",
+                "errorObjType": "TH Pad",
+                "ruleName": "Common",
+                "obj1": {
+                  "typeName": "TH Pad",
+                  "suffix": "(Net-(C33-Pad2)): P3_2"
+                },
+                "isFree": false,
+                "net": "Net-(C33-Pad2)",
+                "explanation": {
+                  "str": "{obj1} is disconnected from other objects of the same network",
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "errData": {
+                    "globalIndex": "err171",
+                    "position": {
+                      "x": 557.0866141732283,
+                      "y": -352.3622050944882
+                    },
+                    "name": "Common",
+                    "obj1": "ie70ie32",
+                    "obj1Type": "TH Pad",
+                    "net": "Net-(C33-Pad2)",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "errorType": "No Connection",
+                    "obj1Suffix": "(Net-(C33-Pad2)): P3_2"
+                  }
+                },
+                "objs": [
+                  "ie70ie32"
+                ],
+                "globalIndex": "err171",
+                "pos": {
+                  "x": 557.0866141732283,
+                  "y": -352.3622050944882
+                },
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|Net-(C33-Pad2)"
+              }
+            ],
+            "doNotTranslate": true,
+            "count": 2,
+            "title": "Net-(C33-Pad2) (2)",
+            "visible": true
+          }
+        ],
+        "visible": true,
+        "count": 23,
+        "title": [
+          "Connection Error",
+          "(23)"
+        ]
+      },
+      {
+        "name": "Netlist Error",
+        "list": [
+          {
+            "name": "Netlist Error",
+            "list": [
+              {
+                "visible": true,
+                "errorType": "Netlist Error",
+                "errorObjType": "Netlist Error",
+                "ruleName": "Import Changes",
+                "ruleTypeName": "Import Changes",
+                "obj1": {
+                  "typeName": "Schematic Netlist",
+                  "suffix": ""
+                },
+                "obj2": {
+                  "typeName": "PCB Netlist",
+                  "suffix": ""
+                },
+                "objs": [
+                  "err148"
+                ],
+                "explanation": {
+                  "str": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+                  "param": {}
+                },
+                "globalIndex": "err148",
+                "parentId": "DRCTab|_|Errors|_|Netlist Error|_|Netlist Error"
+              }
+            ],
+            "count": 1,
+            "title": [
+              "Netlist Error",
+              "(1)"
+            ],
+            "visible": true
+          }
+        ],
+        "visible": true,
+        "count": 1,
+        "title": [
+          "Netlist Error",
+          "(1)"
+        ]
+      }
+    ],
+    "keyComponents": [
+      {
+        "designator": "L4",
+        "name": "10uF",
+        "footprint": "",
+        "supplierId": "",
+        "x": 4783.46,
+        "y": -4881.89,
+        "rotation": 0,
+        "layer": 1
+      },
+      {
+        "designator": "L3",
+        "name": "10uF",
+        "footprint": "",
+        "supplierId": "",
+        "x": 4783.46,
+        "y": -4251.97,
+        "rotation": 0,
+        "layer": 1
+      },
+      {
+        "designator": "L2",
+        "name": "10uF",
+        "footprint": "",
+        "supplierId": "",
+        "x": 4783.46,
+        "y": -3622.05,
+        "rotation": 0,
+        "layer": 1
+      },
+      {
+        "designator": "L1",
+        "name": "10uH",
+        "footprint": "",
+        "supplierId": "",
+        "x": 4783.46,
+        "y": -2992.13,
+        "rotation": 0,
+        "layer": 1
+      },
+      {
+        "designator": "U4",
+        "name": "TPA3116D2",
+        "footprint": "",
+        "supplierId": "",
+        "x": 3976.38,
+        "y": -3937.01,
+        "rotation": 0,
+        "layer": 1
+      },
+      {
+        "designator": "P4",
+        "name": "L_OUT",
+        "footprint": "",
+        "supplierId": "",
+        "x": 5570.87,
+        "y": -4350.39,
+        "rotation": 90,
+        "layer": 1
+      },
+      {
+        "designator": "P3",
+        "name": "R_OUT",
+        "footprint": "",
+        "supplierId": "",
+        "x": 5570.87,
+        "y": -3720.47,
+        "rotation": 90,
+        "layer": 1
+      },
+      {
+        "designator": "REF**",
+        "name": "O_2.5mm",
+        "footprint": "",
+        "supplierId": "",
+        "x": 5728.35,
+        "y": -5275.59,
+        "rotation": 0,
+        "layer": 1
+      },
+      {
+        "designator": "REF**",
+        "name": "O_2.5mm",
+        "footprint": "",
+        "supplierId": "",
+        "x": 5728.35,
+        "y": -2598.43,
+        "rotation": 0,
+        "layer": 1
+      },
+      {
+        "designator": "REF**",
+        "name": "O_2.5mm",
+        "footprint": "",
+        "supplierId": "",
+        "x": 2125.98,
+        "y": -2598.43,
+        "rotation": 0,
+        "layer": 1
+      },
+      {
+        "designator": "REF**",
+        "name": "O_2.5mm",
+        "footprint": "",
+        "supplierId": "",
+        "x": 2125.98,
+        "y": -5275.59,
+        "rotation": 0,
+        "layer": 1
+      },
+      {
+        "designator": "U1",
+        "name": "LM78M09CT",
+        "footprint": "",
+        "supplierId": "",
+        "x": 2952.76,
+        "y": -5039.37,
+        "rotation": 0,
+        "layer": 1
+      },
+      {
+        "designator": "P2",
+        "name": "CONN_01X05",
+        "footprint": "",
+        "supplierId": "",
+        "x": 5748.03,
+        "y": -4881.89,
+        "rotation": 180,
+        "layer": 1
+      },
+      {
+        "designator": "RV1",
+        "name": "RES_ADJ",
+        "footprint": "",
+        "supplierId": "",
+        "x": 2169.29,
+        "y": -4881.89,
+        "rotation": 0,
+        "layer": 1
+      },
+      {
+        "designator": "SW1",
+        "name": "SWITCH_INV",
+        "footprint": "",
+        "supplierId": "",
+        "x": 2073.23,
+        "y": -2992.13,
+        "rotation": 0,
+        "layer": 1
+      },
+      {
+        "designator": "G***",
+        "name": "LOGO",
+        "footprint": "",
+        "supplierId": "",
+        "x": 5251.97,
+        "y": -5221.65,
+        "rotation": 0,
+        "layer": 1
+      },
+      {
+        "designator": "U2",
+        "name": "NE5532",
+        "footprint": "",
+        "supplierId": "",
+        "x": 2952.76,
+        "y": -3622.05,
+        "rotation": 0,
+        "layer": 1
+      },
+      {
+        "designator": "U3",
+        "name": "NE5532",
+        "footprint": "",
+        "supplierId": "",
+        "x": 2952.76,
+        "y": -4251.97,
+        "rotation": 0,
+        "layer": 1
+      },
+      {
+        "designator": "G***",
+        "name": "LOGO",
+        "footprint": "",
+        "supplierId": "",
+        "x": 3267.72,
+        "y": -3937.01,
+        "rotation": -90.00000000000001,
+        "layer": 1
+      }
+    ]
+  }
+}

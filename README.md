@@ -50,7 +50,8 @@ lceda-hack-amp/
 按阶段记录本工程在 `lceda-eprj-refactor` 引擎上的实测推进情况：
 
 - [x] **S0 基线初始化**：归档 `hack_amp` 必需 KiCad 5 源工程文件、原始网表（`amp.net`）与原始 BOM（`Power_amp_v1.1_bom.xlsx`），建立 `project/`、`reports/` 与 `refactor-lock.yaml`。
-- [ ] **S1 原生导入与离线解析**：导入为嘉立创 EDA `.eprj3` 工程至 `project/`，使用 `eprj3-parser` 离线解析 `.esch2` / `.epcb2`，与 `source/kicad/amp.net`（73 器件 / 51 网络）完成基线诊断并输出差异报告至 `reports/`。
+- [x] **S1 原生导入与离线解析**：已通过 `lceda-pro 4.1.126` 完成 KiCad 5 → `.eprj3` 导入（[project/](project/)），并通过 `eprj3-parser` 与在线 ERC/DRC 完成基线诊断，详见 [reports/S1-baseline-diagnosis.md](reports/S1-baseline-diagnosis.md) 与 [reports/s1-baseline-audit.json](reports/s1-baseline-audit.json)。
+  - 关键实证：发现原生直接导入会静默丢失全部 108 个原理图符号实例；经 `amp-cache.lib` 拆分 + `sym-lib-table` 相对路径预处理后 **108/108 符号与 73/73 器件 100% 恢复**，PCB **51/51 网络拓扑 100% 守恒**；当前基线存在 **0% 立创 C 编号绑定、ERC 11 Fatal / 97 Warn、PCB 严格 DRC 86 处违例**。
 - [ ] **S2 立创化 BOM 治理**：通过 `lceda-eprj-refactor` 检索并实库回读校验立创商城 C 编号，完成关键阻容与器件换型/绑定，保持 SCH / PCB / BOM 三端联动。
 - [ ] **S3 电气与制造门禁收敛**：收敛至 **原理图 ERC 0 Error、PCB 严格 DRC 0 Error、网表拓扑 100% 守恒**，且 `refactor-lock.yaml` 声明约束保持 **0 偏移**。
 - [ ] **S4 ECO 与回滚闭环验证**：输出标准 Markdown + JSON ECO 变更单至 `reports/`，并验证异常约束冲突/不存在料号时的无损快照回滚（SHA-256 一致）。

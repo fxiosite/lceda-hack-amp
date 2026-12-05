@@ -1,17 +1,49 @@
-# lceda-hack-amp 工程迁移与改版约束锁配置（初始模板）
-# 供 lceda-eprj-refactor 校验板框、机械接口、关键器件与保护网络的 0 偏移与拓扑守恒。
-# 注：待完成 KiCad -> .eprj3 导入与首次离线解析后，可按实际位号/网络名细化锁定项。
+# lceda-hack-amp 工程迁移与改版约束锁配置（S1 实测更新）
+# 供 lceda-eprj-refactor 校验板框、板边接口、大功率器件与关键网络的 0 偏移与拓扑守恒。
 version: 1
 project: lceda-hack-amp
 source_format: kicad5
 description: >
-  基于开源 TPA3116D2 功放工程 hack_amp（73 器件 / 51 网络）的嘉立创 EDA (.eprj3) 迁移、
-  立创商城 C 编号绑定、ERC/DRC 治理与增量改版可行性验证。
+  基于开源 TPA3116D2 功放工程 hack_amp（73 器件 / 51 网络 / 99.50x75.90mm 双层板）的
+  嘉立创 EDA (.eprj3) 迁移、立创商城 C 编号绑定、ERC/DRC 治理与增量改版可行性验证。
 
 locks:
   board_outline:
     locked: true
     tolerance_mil: 0
-  components: []
+    baseline_mm:
+      width: 99.5
+      height: 75.9
+  components:
+    - designator: U4
+      reason: TPA3116D2 主功放芯片及散热/功率回路核心位置锁定
+      tolerance_mil: 0
+    - designator: P2
+      reason: 板边 3.5mm 音频输入接口位置锁定
+      tolerance_mil: 0
+    - designator: P3
+      reason: 板边右声道扬声器输出端子 (R_OUT) 位置锁定
+      tolerance_mil: 0
+    - designator: P4
+      reason: 板边左声道扬声器输出端子 (L_OUT) 位置锁定
+      tolerance_mil: 0
+    - designator: RV1
+      reason: 板边音量电位器机械位置锁定
+      tolerance_mil: 0
+    - designator: SW1
+      reason: 板边开关机械位置锁定
+      tolerance_mil: 0
+    - designator: L1
+      reason: 功放 LC 滤波功率电感阵列位置锁定
+      tolerance_mil: 0
+    - designator: L2
+      tolerance_mil: 0
+    - designator: L3
+      tolerance_mil: 0
+    - designator: L4
+      tolerance_mil: 0
   protected_nets:
     - GND
+    - VCC
+    - /IN_L
+    - /IN_R
