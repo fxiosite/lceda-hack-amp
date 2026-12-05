@@ -1,0 +1,17 @@
+# lceda-hack-amp 工程迁移与改版约束锁配置（初始模板）
+# 供 lceda-eprj-refactor 校验板框、机械接口、关键器件与保护网络的 0 偏移与拓扑守恒。
+# 注：待完成 KiCad -> .eprj3 导入与首次离线解析后，可按实际位号/网络名细化锁定项。
+version: 1
+project: lceda-hack-amp
+source_format: kicad5
+description: >
+  基于开源 TPA3116D2 功放工程 hack_amp（73 器件 / 51 网络）的嘉立创 EDA (.eprj3) 迁移、
+  立创商城 C 编号绑定、ERC/DRC 治理与增量改版可行性验证。
+
+locks:
+  board_outline:
+    locked: true
+    tolerance_mil: 0
+  components: []
+  protected_nets:
+    - GND

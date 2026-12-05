@@ -1,0 +1,20 @@
+# macOS / OS artifacts
+.DS_Store
+Thumbs.db
+
+# Temporary / backup / sandbox outputs
+*.bak
+*.tmp
+*.log
+tmp/
+.snapshots/
+
+# KiCad local backups if opened locally
+*-backups/
+*.kicad_pcb-bak
+*.sch-bak
+fp-info-cache
+
+# LCEDA local lock / cache files
+*.lck
+.lceda-cache/
