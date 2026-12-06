@@ -1,0 +1,466 @@
+{
+  "ecoId": "ECO-S3-S4-HACK-AMP-CONVERGENCE",
+  "projectName": "lceda-hack-amp-v2",
+  "intent": "修复 S2 排查出的 21 处语义错料（17 处加固报告错料 + R20-R23 33Ω→3.3Ω）、修正 L2-L4 原理图与 PCB 标注（10uF→10uH）、清理空白模板 Board1、对齐 46 组 SCH/PCB 网络名与 6 处封装 UUID、重建双面铺铜并修复最后 1 处间距违例，收敛至 ERC 0 Error / 严格 DRC 0 Error",
+  "status": "PASSED",
+  "hashes": {},
+  "guard": {
+    "passed": true,
+    "checkedLocks": {
+      "boardOutline": true,
+      "componentCount": 10,
+      "protectedNetCount": 4
+    },
+    "violations": []
+  },
+  "gates": {
+    "ercErrors": 0,
+    "drcErrors": 0,
+    "netlistConserved": true
+  },
+  "summary": {
+    "bomAdded": 0,
+    "bomRemoved": 0,
+    "bomModified": 25,
+    "pcbMoved": 0,
+    "boardOutlineChanged": false,
+    "netsAdded": 44,
+    "netsRemoved": 47,
+    "netsModified": 0
+  },
+  "diff": {
+    "projectName": "lceda-hack-amp-v2",
+    "bom": {
+      "added": [],
+      "removed": [],
+      "modified": [
+        {
+          "designator": "C1",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C20485565",
+              "after": "C126276"
+            },
+            {
+              "field": "footprint",
+              "before": "0b9e9d6cd95f1e8c",
+              "after": "55f223525de4d3ca"
+            }
+          ]
+        },
+        {
+          "designator": "C10",
+          "changes": [
+            {
+              "field": "footprint",
+              "before": "47498788829b9539",
+              "after": "5ec56ecdcec11d22"
+            }
+          ]
+        },
+        {
+          "designator": "C2",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C20485565",
+              "after": "C126276"
+            }
+          ]
+        },
+        {
+          "designator": "C31",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C346939",
+              "after": "C407888"
+            }
+          ]
+        },
+        {
+          "designator": "C32",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C346939",
+              "after": "C407888"
+            }
+          ]
+        },
+        {
+          "designator": "C33",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C9900012295",
+              "after": "C967581"
+            },
+            {
+              "field": "footprint",
+              "before": "199075be2ff9e720",
+              "after": "0c9c7561686bf930"
+            }
+          ]
+        },
+        {
+          "designator": "C34",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C9900012295",
+              "after": "C967581"
+            },
+            {
+              "field": "footprint",
+              "before": "199075be2ff9e720",
+              "after": "0c9c7561686bf930"
+            }
+          ]
+        },
+        {
+          "designator": "C35",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C9900012295",
+              "after": "C967581"
+            },
+            {
+              "field": "footprint",
+              "before": "199075be2ff9e720",
+              "after": "0c9c7561686bf930"
+            }
+          ]
+        },
+        {
+          "designator": "C36",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C9900012295",
+              "after": "C967581"
+            },
+            {
+              "field": "footprint",
+              "before": "199075be2ff9e720",
+              "after": "0c9c7561686bf930"
+            }
+          ]
+        },
+        {
+          "designator": "C37",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C9900015724",
+              "after": "C128805"
+            }
+          ]
+        },
+        {
+          "designator": "C38",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C9900015724",
+              "after": "C128805"
+            }
+          ]
+        },
+        {
+          "designator": "C39",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C9900015724",
+              "after": "C128805"
+            }
+          ]
+        },
+        {
+          "designator": "C40",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C9900015724",
+              "after": "C128805"
+            }
+          ]
+        },
+        {
+          "designator": "C6",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C346939",
+              "after": "C407888"
+            }
+          ]
+        },
+        {
+          "designator": "C7",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C346939",
+              "after": "C407888"
+            }
+          ]
+        },
+        {
+          "designator": "L2",
+          "changes": [
+            {
+              "field": "name",
+              "before": "10uF",
+              "after": "10uH"
+            }
+          ]
+        },
+        {
+          "designator": "L3",
+          "changes": [
+            {
+              "field": "name",
+              "before": "10uF",
+              "after": "10uH"
+            }
+          ]
+        },
+        {
+          "designator": "L4",
+          "changes": [
+            {
+              "field": "name",
+              "before": "10uF",
+              "after": "10uH"
+            }
+          ]
+        },
+        {
+          "designator": "R20",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C17634",
+              "after": "C16257"
+            }
+          ]
+        },
+        {
+          "designator": "R21",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C17634",
+              "after": "C16257"
+            }
+          ]
+        },
+        {
+          "designator": "R22",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C17634",
+              "after": "C16257"
+            }
+          ]
+        },
+        {
+          "designator": "R23",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C17634",
+              "after": "C16257"
+            }
+          ]
+        },
+        {
+          "designator": "U1",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C32710639",
+              "after": "C8615"
+            }
+          ]
+        },
+        {
+          "designator": "U2",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C183068",
+              "after": "C5326"
+            }
+          ]
+        },
+        {
+          "designator": "U3",
+          "changes": [
+            {
+              "field": "supplierPart",
+              "before": "C183068",
+              "after": "C5326"
+            }
+          ]
+        }
+      ]
+    },
+    "pcb": {
+      "added": [],
+      "removed": [],
+      "moved": [],
+      "boardOutlineChanged": false,
+      "boardOutlinesBefore": [
+        {
+          "id": "ie1713",
+          "lineNumber": 5740,
+          "pcb": "amp",
+          "layerId": 11,
+          "width": 5.90551,
+          "path": [
+            1968.50394,
+            -2442.91339,
+            "L",
+            1968.50394,
+            -5431.10236,
+            5885.82677,
+            -5431.10236,
+            5885.82677,
+            -2442.91339,
+            1968.50394,
+            -2442.91339
+          ],
+          "locked": false
+        }
+      ],
+      "boardOutlinesAfter": [
+        {
+          "id": "ie1713",
+          "lineNumber": 5793,
+          "pcb": "amp",
+          "layerId": 11,
+          "width": 5.90551,
+          "path": [
+            1968.50394,
+            -2442.91339,
+            "L",
+            1968.50394,
+            -5431.10236,
+            5885.82677,
+            -5431.10236,
+            5885.82677,
+            -2442.91339,
+            1968.50394,
+            -2442.91339
+          ],
+          "locked": false
+        }
+      ]
+    },
+    "nets": {
+      "added": [
+        "$1N10",
+        "$1N14",
+        "$1N15",
+        "$1N16",
+        "$1N17",
+        "$1N18",
+        "$1N22",
+        "$1N23",
+        "$1N24",
+        "$1N25",
+        "$1N26",
+        "$1N27",
+        "$1N3",
+        "$1N30",
+        "$1N31",
+        "$1N32",
+        "$1N33",
+        "$1N39",
+        "$1N4",
+        "$1N40",
+        "$1N43",
+        "$1N5",
+        "$1N50",
+        "$1N51",
+        "$1N52",
+        "$1N53",
+        "$1N57",
+        "$1N59",
+        "$1N6",
+        "$1N62",
+        "$1N64",
+        "$1N68",
+        "$1N7",
+        "$1N70",
+        "$1N72",
+        "$1N73",
+        "$1N74",
+        "$1N8",
+        "$1N81",
+        "$1N82",
+        "$1N9",
+        "+12V",
+        "6V",
+        "MUTE"
+      ],
+      "removed": [
+        "+9V",
+        "/4.5V",
+        "/MUTE",
+        "Net-(C1-Pad1)",
+        "Net-(C1-Pad2)",
+        "Net-(C11-Pad1)",
+        "Net-(C12-Pad1)",
+        "Net-(C13-Pad1)",
+        "Net-(C13-Pad2)",
+        "Net-(C15-Pad1)",
+        "Net-(C15-Pad2)",
+        "Net-(C16-Pad2)",
+        "Net-(C17-Pad2)",
+        "Net-(C19-Pad1)",
+        "Net-(C19-Pad2)",
+        "Net-(C2-Pad1)",
+        "Net-(C2-Pad2)",
+        "Net-(C20-Pad1)",
+        "Net-(C20-Pad2)",
+        "Net-(C21-Pad1)",
+        "Net-(C21-Pad2)",
+        "Net-(C22-Pad1)",
+        "Net-(C22-Pad2)",
+        "Net-(C33-Pad2)",
+        "Net-(C34-Pad2)",
+        "Net-(C35-Pad2)",
+        "Net-(C36-Pad2)",
+        "Net-(C37-Pad2)",
+        "Net-(C38-Pad2)",
+        "Net-(C39-Pad2)",
+        "Net-(C40-Pad2)",
+        "Net-(CON1-Pad1)",
+        "Net-(D2-Pad1)",
+        "Net-(P2-Pad4)",
+        "Net-(P2-Pad5)",
+        "Net-(R1-Pad1)",
+        "Net-(R10-Pad1)",
+        "Net-(R12-Pad2)",
+        "Net-(R13-Pad2)",
+        "Net-(R14-Pad2)",
+        "Net-(R16-Pad2)",
+        "Net-(R2-Pad1)",
+        "Net-(R3-Pad2)",
+        "Net-(R4-Pad2)",
+        "Net-(R5-Pad1)",
+        "Net-(R6-Pad1)",
+        "Net-(U4-Pad16)"
+      ],
+      "modified": []
+    },
+    "hasAnyChange": true
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "verifiedAt": "2026-12-06T08:22:12.171Z",
+  "baselineSha256": "ac5c17c79886b26fde9445a536c9ab99d7407df69bf57f7b19a43d49ff6b360d",
+  "s3Gates": {
+    "ercFatal": 0,
+    "ercError": 0,
+    "ercWarn": 100,
+    "strictDrcState": "passed",
+    "strictDrcViolations": 0,
+    "formatValidateSchOk": true,
+    "formatValidatePcbOk": true,
+    "constraintGuardPassed": true,
+    "constraintGuardViolations": 0,
+    "pcbMovedComponents": 0
+  },
+  "e1ConstraintConflictRollback": {
+    "intercepted": true,
+    "violations": [
+      {
+        "code": "LOCKED_COMPONENT_MOVED",
+        "target": "U4",
+        "message": "Locked component U4 drifted by 120 mil (tolerance: 0 mil), angle delta undefined deg.",
+        "details": {
+          "distanceMil": 120,
+          "toleranceMil": 0
+        }
+      }
+    ],
+    "hashChangedDuringTamper": true,
+    "restoredSha256": "ac5c17c79886b26fde9445a536c9ab99d7407df69bf57f7b19a43d49ff6b360d"
+  },
+  "e2SemanticAndMissingPartBlock": {
+    "missingPartBlocked": true,
+    "missingPartRules": [
+      "existence"
+    ],
+    "misboundPartBlocked": true,
+    "misboundPartRules": [
+      "category",
+      "footprint",
+      "footprint"
+    ],
+    "projectUntouchedSha256Match": true
+  }
+}

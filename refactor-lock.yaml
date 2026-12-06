@@ -45,5 +45,5 @@ locks:
   protected_nets:
     - GND
     - VCC
-    - /IN_L
-    - /IN_R
+    - IN_L
+    - IN_R

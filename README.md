@@ -57,8 +57,11 @@ lceda-hack-amp/
   - 实时检索并原位绑定 **73/73（100%）立创商城 C 编号**，修复 `L2/L3/L4` `10uF` → `10uH` 标注错误，并通过轨道 A 补齐 11 处 `MISSFOOTPRINT` 封装 UUID，**原理图 ERC 降至 0 Error**；
   - 对齐 `amp.pro` 线宽规则（0.2–5.0mm）消除 **62 处 Physical Error**，并从 `source/kicad/amp.kicad_pcb` 确定性恢复全部 **185 段导入丢弃的铜走线**，重建双面 GND 铺铜后 **23 处 Connection Error 降至 0**；
   - 约束锁守卫（[refactor-lock.yaml](refactor-lock.yaml)）**0 违例 / 0 mil 偏移**，51 网络 **100% 守恒**，详见 [reports/S2-eco-report.md](reports/S2-eco-report.md) 与 [reports/s2-lcsc-bom-binding.json](reports/s2-lcsc-bom-binding.json)。
-- [ ] **S3 最终门禁收敛（0 Netlist Error）**：清理空白模板 `Schematic1` / `PCB1`，对齐原理图与 PCB 网络前缀差异后执行增量同步，收敛最后 1 处 `Netlist Error` 至 **严格 DRC 0 Error**。
-- [ ] **S4 ECO 与回滚闭环验证**：输出标准 Markdown + JSON ECO 变更单至 `reports/`，并验证异常约束冲突/不存在料号时的无损快照回滚（SHA-256 一致）。
+- [x] **S3 语义错料修复与最终门禁收敛（ERC 0 Error / 严格 DRC 0 Error）**：
+  - 按 `lceda-eprj-refactor` 7 条 BOM 语义校验门禁重绑 S2 排查出的 **21 处语义错料**（含 `C1/C2` WIMA `C126276`、`C6/C7/C31/C32` 25V `C407888`、`C33–C36` `0805` `C967581`、`C37–C40` `10nF 100V` `C128805`、`U1` `CJ78L12` `C8615`、`U2/U3` `NE5532P` `C5326`，以及额外发现的 `R20–R23` 33Ω→3.3Ω `C16257`），并同步修复原理图与 PCB 上 `L2–L4` 的 `10uF → 10uH` 标注；
+  - 删除空白模板 `Board1`（`Schematic1`/`PCB1`），对齐 6 处原理图封装 UUID 与 46 组 SCH/PCB 网络名（规范化 KiCad `/IN_L`→`IN_L`、`/IN_R`→`IN_R`），标记 6 个纯机械安装孔/LOGO 封装为非 BOM/非同步器件，重建双面铺铜并微调 1 段 `0.40mm → 0.30mm` 线宽满足 `0.24mm` 间距规则；
+  - 实机在线门禁收敛：**原理图 ERC 0 Fatal / 0 Error**、**PCB 严格 DRC 0 Error（`passed`）**、`amp.esch2`/`amp.epcb2` 通过 `lceda-pro format validate`、73 颗器件 **0 mil 位移**、约束锁 **0 违例**。
+- [x] **S4 ECO 与回滚闭环验证**：已生成标准 Markdown + JSON ECO 变更单（[reports/S3-S4-eco-report.md](reports/S3-S4-eco-report.md) / [reports/S3-S4-eco-report.json](reports/S3-S4-eco-report.json)），并在隔离副本上实测通过 E1（锁定器件 `U4` 位移拦截 + 无损快照回滚，SHA-256 `ac5c17c7...` 100% 一致）与 E2（幻觉料号/语义错料写入前阻断），完整证据见 [reports/s4-rollback-verification.json](reports/s4-rollback-verification.json)。
 
 ---
 
